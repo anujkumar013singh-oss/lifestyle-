@@ -1,0 +1,2972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dil Se Ghar Tak — Ancient Wisdom for Modern Living</title>
+  <meta name="description" content="Dil Se Ghar Tak brings you time-tested Indian home remedies, beauty treatments, and wellness practices — curated with love, backed by tradition." />
+  <meta name="keywords" content="Indian home remedies, dadi ke nuskhe, natural beauty, Ayurvedic wellness, home remedies, traditional Indian medicine" />
+  <meta property="og:title" content="Dil Se Ghar Tak — Ancient Wisdom for Modern Living" />
+  <meta property="og:description" content="Discover the gentle power of traditional Indian wellness practices, passed down through generations." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#4A6741" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --color-bg:          #F5F0E8;
+      --color-bg-alt:      #EDE8DE;
+      --color-bg-dark:     #2C2A25;
+      --color-green:       #4A6741;
+      --color-green-light: #7A9E6F;
+      --color-green-pale:  #D6E4D0;
+      --color-amber:       #C8976A;
+      --color-amber-light: #E8C9A8;
+      --color-text:        #2C2A25;
+      --color-text-muted:  #7A7570;
+      --color-text-light:  #F5F0E8;
+      --color-border:      rgba(74, 103, 65, 0.15);
+
+      --font-serif:  'Cormorant Garamond', Georgia, serif;
+      --font-sans:   'DM Sans', system-ui, sans-serif;
+
+      --space-xs:  0.5rem;
+      --space-sm:  1rem;
+      --space-md:  2rem;
+      --space-lg:  4rem;
+      --space-xl:  6rem;
+      --space-2xl: 10rem;
+
+      --radius-sm: 4px;
+      --radius-md: 10px;
+      --radius-lg: 20px;
+      --radius-pill: 100px;
+
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --shadow-sm: 0 1px 3px rgba(44, 42, 37, 0.08);
+      --shadow-md: 0 4px 20px rgba(44, 42, 37, 0.1);
+      --shadow-lg: 0 12px 40px rgba(44, 42, 37, 0.12);
+
+      --nav-height: 72px;
+      --max-width: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: auto;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Scroll Progress */
+    #scroll-progress {
+      position: fixed;
+      top: 0; left: 0;
+      width: 0%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-green), var(--color-amber));
+      z-index: 1000;
+    }
+
+    /* Navigation */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 900;
+      height: var(--nav-height);
+      display: flex;
+      align-items: center;
+      padding: 0 var(--space-md);
+      transition: background-color var(--transition), box-shadow var(--transition);
+    }
+
+    .nav.scrolled {
+      background-color: rgba(245, 240, 232, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-inner {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: var(--color-green);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-logo span { color: var(--color-amber); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: var(--color-text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--color-green); }
+
+    .nav-cta {
+      background-color: var(--color-green);
+      color: var(--color-text-light) !important;
+      padding: 0.5rem 1.25rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.875rem !important;
+      transition: background-color var(--transition) !important;
+    }
+
+    .nav-cta:hover { background-color: var(--color-green-light) !important; }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--color-green);
+      transition: transform var(--transition), opacity var(--transition);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: var(--nav-height);
+        left: 0; right: 0;
+        background-color: rgba(245, 240, 232, 0.98);
+        backdrop-filter: blur(16px);
+        flex-direction: column;
+        padding: var(--space-md);
+        gap: var(--space-sm);
+        box-shadow: var(--shadow-md);
+        text-align: center;
+      }
+      .nav-links.open { display: flex; }
+      .nav-toggle { display: flex; }
+    }
+
+    /* Section base */
+    .section { padding: var(--space-xl) var(--space-md); }
+    .container { max-width: var(--max-width); margin: 0 auto; }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-amber);
+      margin-bottom: var(--space-sm);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--color-text);
+      margin-bottom: var(--space-sm);
+    }
+
+    .section-title em { font-style: italic; color: var(--color-green); }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--color-text-muted);
+      max-width: 560px;
+      line-height: 1.8;
+    }
+
+    /* Hero */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: var(--nav-height);
+      background-color: var(--color-bg);
+    }
+
+    .hero-bg-pattern {
+      position: absolute;
+      top: 0; right: 0;
+      width: 55%; height: 100%;
+      opacity: 0.06;
+      background-image: radial-gradient(circle at 2px 2px, var(--color-green) 1px, transparent 0);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+
+    .hero-bg-circle {
+      position: absolute;
+      top: 10%; right: 5%;
+      width: 420px; height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--color-green-pale) 0%, transparent 70%);
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--space-md);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: center;
+    }
+
+    .hero-content { z-index: 1; }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-green);
+      background-color: var(--color-green-pale);
+      padding: 0.4rem 1rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--color-green);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 6vw, 5.5rem);
+      font-weight: 300;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      color: var(--color-text);
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-title .line { display: block; overflow: hidden; }
+    .hero-title .line-inner { display: block; }
+    .hero-title em { font-style: italic; font-weight: 400; color: var(--color-green); }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--color-text-muted);
+      line-height: 1.8;
+      max-width: 440px;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--color-green);
+      color: var(--color-text-light);
+      padding: 0.875rem 2rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background-color var(--transition), transform var(--transition);
+      cursor: pointer;
+      border: none;
+      font-family: var(--font-sans);
+    }
+
+    .btn-primary:hover { background-color: var(--color-green-light); transform: translateY(-1px); }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--color-text);
+      padding: 0.875rem 1.5rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+      font-weight: 400;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: color var(--transition);
+      border: 1.5px solid var(--color-border);
+      cursor: pointer;
+      font-family: var(--font-sans);
+    }
+
+    .btn-secondary:hover { color: var(--color-green); border-color: var(--color-green-light); }
+
+    .hero-stats {
+      display: flex;
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--color-border);
+    }
+
+    .hero-stat-number {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 400;
+      color: var(--color-green);
+      line-height: 1;
+    }
+
+    .hero-stat-label { font-size: 0.8rem; color: var(--color-text-muted); margin-top: 0.25rem; }
+
+    .hero-visual {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: var(--space-md);
+      box-shadow: var(--shadow-lg);
+      max-width: 340px;
+      width: 100%;
+      position: relative;
+    }
+
+    .hero-card-image {
+      width: 100%;
+      height: 220px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--color-green-pale) 0%, var(--color-amber-light) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: var(--space-sm);
+      overflow: hidden;
+    }
+
+    .hero-card-botanical { width: 140px; height: 140px; opacity: 0.8; }
+
+    .hero-card-tag {
+      position: absolute;
+      top: var(--space-sm); right: var(--space-sm);
+      background: var(--color-green);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 0.3rem 0.75rem;
+      border-radius: var(--radius-pill);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .hero-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 500;
+      color: var(--color-text);
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-card-sub { font-size: 0.85rem; color: var(--color-text-muted); }
+
+    .hero-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--color-border);
+    }
+
+    .hero-card-rating { display: flex; align-items: center; gap: 4px; font-size: 0.8rem; color: var(--color-amber); }
+    .hero-card-reviews { font-size: 0.75rem; color: var(--color-text-muted); }
+
+    .hero-badge {
+      position: absolute;
+      bottom: -20px; left: -20px;
+      background: var(--color-amber);
+      color: white;
+      border-radius: var(--radius-md);
+      padding: var(--space-sm);
+      box-shadow: var(--shadow-md);
+      min-width: 130px;
+    }
+
+    .hero-badge-number { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 400; line-height: 1; }
+    .hero-badge-text { font-size: 0.75rem; opacity: 0.9; margin-top: 2px; }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: center; gap: var(--space-lg); }
+      .hero-desc { margin: 0 auto var(--space-md); }
+      .hero-actions { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-visual { display: none; }
+    }
+
+    /* =============================================
+       ABOUT / PHILOSOPHY — Redesigned
+       ============================================= */
+
+    #about {
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      overflow: hidden;
+      padding: 0;
+    }
+
+    /* Full-bleed cinematic image banner at top */
+    .about-banner {
+      position: relative;
+      width: 100%;
+      height: 70vh;
+      min-height: 420px;
+      max-height: 640px;
+      overflow: hidden;
+    }
+
+    .about-banner-img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+      display: block;
+    }
+
+    /* Gradient scrim — fades into the section below */
+    .about-banner-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(44, 42, 37, 0.15) 0%,
+        rgba(44, 42, 37, 0.55) 60%,
+        var(--color-bg) 100%
+      );
+    }
+
+    /* Centred quote sits in the lower third of the banner */
+    .about-banner-quote {
+      position: absolute;
+      bottom: var(--space-xl);
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      max-width: 680px;
+      text-align: center;
+    }
+
+    .about-banner-quote blockquote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.4rem, 3vw, 2.1rem);
+      font-weight: 300;
+      font-style: italic;
+      line-height: 1.4;
+      color: #fff;
+      margin: 0 0 0.75rem;
+      letter-spacing: 0.01em;
+    }
+
+    .about-banner-quote cite {
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.6);
+      font-style: normal;
+    }
+
+    /* ---- Body of the section ---- */
+    .about-body-wrap {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: var(--space-xl) var(--space-md) var(--space-xl);
+    }
+
+    /* Intro row — label + large headline left, two paragraphs right */
+    .about-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: start;
+      margin-bottom: var(--space-xl);
+      padding-bottom: var(--space-xl);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .about-intro-left .section-label { color: var(--color-amber); }
+    .about-intro-left .section-title { color: var(--color-text); }
+    .about-intro-left .section-title em { color: var(--color-green); }
+
+    .about-intro-right {
+      padding-top: 0.5rem;
+    }
+
+    .about-body-text {
+      font-size: 1.05rem;
+      color: var(--color-text-muted);
+      line-height: 1.9;
+      margin-bottom: var(--space-md);
+    }
+
+    .about-body-text:last-child { margin-bottom: 0; }
+
+    /* ---- Four pillars — horizontal strip ---- */
+    .about-pillars-heading {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-md);
+    }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--color-border);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .about-pillar {
+      background: var(--color-bg);
+      padding: var(--space-md) var(--space-sm) var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      transition: background-color var(--transition);
+    }
+
+    .about-pillar:hover { background-color: var(--color-bg-alt); }
+
+    /* Image thumbnail for pillar icon */
+    .about-pillar-thumb {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .about-pillar-thumb img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+    }
+
+    /* Thin green top accent line per pillar */
+    .about-pillar::before {
+      content: '';
+      display: block;
+      width: 28px;
+      height: 2px;
+      background: var(--color-green);
+      border-radius: 2px;
+    }
+
+    .about-pillar-title {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--color-text);
+      line-height: 1.2;
+    }
+
+    .about-pillar-desc {
+      font-size: 0.82rem;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* ---- Stat strip at the very bottom ---- */
+    .about-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--color-border);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-top: var(--space-xl);
+    }
+
+    .about-stat-item {
+      background: var(--color-bg-alt);
+      padding: var(--space-md);
+      text-align: center;
+    }
+
+    .about-stat-num {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 300;
+      color: var(--color-green);
+      line-height: 1;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .about-stat-label {
+      font-size: 0.78rem;
+      color: var(--color-text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .about-intro { grid-template-columns: 1fr; gap: var(--space-md); }
+      .about-pillars { grid-template-columns: repeat(2, 1fr); }
+      .about-stats-strip { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .about-pillars { grid-template-columns: 1fr; }
+      .about-stats-strip { grid-template-columns: 1fr; }
+      .about-banner { height: 55vw; min-height: 280px; }
+      .about-banner-quote blockquote { font-size: 1.15rem; }
+    }
+
+    /* Remedies */
+    #remedies { background-color: var(--color-bg-alt); overflow: hidden; padding-bottom: 0; }
+
+    .remedies-header {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--space-md);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: var(--space-lg);
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .remedies-scroll-track {
+      display: flex;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md) var(--space-xl);
+      overflow-x: auto;
+      overflow-y: visible;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      cursor: grab;
+    }
+
+    .remedies-scroll-track::-webkit-scrollbar { display: none; }
+
+    .remedy-card {
+      flex: 0 0 280px;
+      background: white;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+      will-change: transform;
+    }
+
+    .remedy-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+    .remedy-card-image {
+      height: 180px;
+      background: linear-gradient(135deg, var(--color-green-pale), var(--color-amber-light));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .remedy-card-image::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 40px;
+      background: linear-gradient(transparent, white);
+    }
+
+    .remedy-emoji { font-size: 4rem; line-height: 1; }
+    .remedy-card-body { padding: var(--space-sm); }
+    .remedy-category { font-size: 0.7rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-amber); margin-bottom: 0.4rem; }
+    .remedy-title { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 500; color: var(--color-text); margin-bottom: 0.4rem; }
+    .remedy-desc { font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: var(--space-sm); }
+    .remedy-meta { display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: var(--color-text-muted); }
+    .remedy-time { display: flex; align-items: center; gap: 4px; }
+    .remedy-difficulty { display: flex; gap: 3px; }
+    .difficulty-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--color-border); }
+    .difficulty-dot.filled { background: var(--color-green); }
+
+    /* Beauty */
+    #beauty { background-color: var(--color-bg); }
+
+    .beauty-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+    }
+
+    .beauty-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+      cursor: pointer;
+    }
+
+    .beauty-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .beauty-card:first-child { grid-row: span 2; }
+
+    .beauty-card-thumb { height: 200px; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; }
+    .beauty-card:first-child .beauty-card-thumb { height: 420px; }
+    .beauty-card:first-child .beauty-card-title { font-size: 1.5rem; }
+    .beauty-card:first-child .beauty-card-desc { font-size: 1.1rem; line-height: 1.75; }
+
+    .beauty-card-thumb-1 { background: linear-gradient(135deg, #f5e6d3, #e8c9a8); }
+    .beauty-card-thumb-2 { background: linear-gradient(135deg, #d6e8d0, #b8d4b0); }
+    .beauty-card-thumb-3 { background: linear-gradient(135deg, #e8e0f0, #d0c8e8); }
+    .beauty-card-thumb-4 { background: linear-gradient(135deg, #f0e8d8, #e0d0b8); }
+    .beauty-card-thumb-5 { background: linear-gradient(135deg, #d8e8f0, #b8d0e0); }
+    .beauty-card-thumb-6 { background: linear-gradient(135deg, #f5d6e8, #e0b8d0); }
+    .beauty-card-thumb-7 { background: linear-gradient(135deg, #e8f0d6, #c8d8b0); }
+    .beauty-card-thumb-8 { background: linear-gradient(135deg, #f0d8d8, #d8b8b8); }
+    .beauty-card-thumb-9 { background: linear-gradient(135deg, #d8d8f0, #b8b8d8); }
+
+    .beauty-card-body { padding: var(--space-sm) var(--space-sm) var(--space-md); }
+
+    .beauty-card-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-green);
+      background: var(--color-green-pale);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 0.5rem;
+    }
+
+    .beauty-card-title { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 500; color: var(--color-text); margin-bottom: 0.4rem; }
+    .beauty-card-desc { font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.6; }
+
+    @media (max-width: 768px) {
+      .beauty-grid { grid-template-columns: 1fr; }
+      .beauty-card:first-child { grid-row: span 1; }
+    }
+
+    /* How It Works */
+    #howitworks { background-color: var(--color-bg-alt); overflow: hidden; }
+
+    .how-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl); align-items: start; }
+    .how-sticky { position: sticky; top: calc(var(--nav-height) + var(--space-md)); }
+
+    .how-steps { padding: var(--space-lg) 0; }
+
+    .how-step {
+      display: flex;
+      gap: var(--space-md);
+      padding: var(--space-md) 0;
+      border-bottom: 1px solid var(--color-border);
+      opacity: 0.35;
+      transition: opacity var(--transition);
+    }
+
+    .how-step.active { opacity: 1; }
+    .how-step:last-child { border-bottom: none; }
+
+    .how-step-num {
+      flex: 0 0 48px;
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: var(--color-green-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      color: var(--color-green);
+      font-weight: 500;
+      transition: background-color var(--transition);
+    }
+
+    .how-step.active .how-step-num { background: var(--color-green); color: white; }
+
+    .how-step-title { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 500; color: var(--color-text); margin-bottom: 0.35rem; }
+    .how-step-desc { font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.7; }
+
+    .how-visual-panel {
+      height: 460px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      transition: background var(--transition);
+      box-shadow: var(--shadow-md);
+    }
+
+    .how-visual-panel[data-step="1"] { background: linear-gradient(135deg, #d6e4d0, #b8d4b0); }
+    .how-visual-panel[data-step="2"] { background: linear-gradient(135deg, #f5e6d3, #e8c9a8); }
+    .how-visual-panel[data-step="3"] { background: linear-gradient(135deg, #e8e0f0, #d0c8e8); }
+    .how-visual-panel[data-step="4"] { background: linear-gradient(135deg, #f0e8d8, #e0d0b8); }
+
+    @media (max-width: 900px) {
+      .how-wrapper { grid-template-columns: 1fr; }
+      .how-sticky { position: static; display: none; }
+      .how-step { opacity: 1; }
+    }
+
+    /* Testimonials */
+    #testimonials { background-color: var(--color-bg-dark); overflow: hidden; }
+
+    .testimonials-header { text-align: center; max-width: 560px; margin: 0 auto var(--space-xl); }
+    .testimonials-header .section-title { color: var(--color-text-light); }
+    .testimonials-header .section-label { color: var(--color-amber); }
+    .testimonials-header .section-subtitle { color: rgba(245, 240, 232, 0.6); }
+
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-sm); }
+
+    .testimonial-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md);
+      will-change: transform;
+    }
+
+    .testimonial-stars { display: flex; gap: 3px; margin-bottom: var(--space-sm); }
+    .star { color: var(--color-amber); font-size: 0.9rem; }
+
+    .testimonial-quote { font-family: var(--font-serif); font-size: 1.05rem; font-style: italic; color: rgba(245, 240, 232, 0.85); line-height: 1.7; margin-bottom: var(--space-md); }
+
+    .testimonial-author { display: flex; align-items: center; gap: var(--space-sm); }
+
+    .testimonial-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      font-weight: 500;
+      color: white;
+    }
+
+    .avatar-1 { background: var(--color-green); }
+    .avatar-2 { background: var(--color-amber); }
+    .avatar-3 { background: #8A7AB4; }
+
+    .testimonial-name { font-size: 0.9rem; font-weight: 500; color: var(--color-text-light); }
+    .testimonial-location { font-size: 0.75rem; color: rgba(245, 240, 232, 0.5); }
+
+    @media (max-width: 768px) { .testimonials-grid { grid-template-columns: 1fr; } }
+
+    /* Newsletter */
+    #newsletter { background-color: var(--color-bg); }
+
+    .newsletter-inner { max-width: 700px; margin: 0 auto; text-align: center; }
+
+    .newsletter-title { font-family: var(--font-serif); font-size: clamp(2rem, 4vw, 3rem); font-weight: 400; color: var(--color-text); line-height: 1.2; margin-bottom: var(--space-sm); }
+    .newsletter-title em { font-style: italic; color: var(--color-green); }
+    .newsletter-desc { font-size: 1rem; color: var(--color-text-muted); line-height: 1.8; margin-bottom: var(--space-lg); }
+
+    .newsletter-form {
+      display: flex;
+      gap: var(--space-xs);
+      max-width: 480px;
+      margin: 0 auto var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      min-width: 200px;
+      padding: 0.875rem 1.25rem;
+      border: 1.5px solid var(--color-border);
+      border-radius: var(--radius-pill);
+      background: white;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      color: var(--color-text);
+      outline: none;
+      transition: border-color var(--transition);
+    }
+
+    .newsletter-form input:focus { border-color: var(--color-green-light); }
+    .newsletter-form input::placeholder { color: var(--color-text-muted); }
+    .newsletter-note { font-size: 0.8rem; color: var(--color-text-muted); }
+
+    .newsletter-features { display: flex; justify-content: center; gap: var(--space-md); margin-top: var(--space-xl); flex-wrap: wrap; }
+
+    .newsletter-feature { display: flex; align-items: center; gap: var(--space-xs); font-size: 0.875rem; color: var(--color-text-muted); }
+
+    .newsletter-feature-icon {
+      width: 20px; height: 20px;
+      border-radius: 50%;
+      background: var(--color-green-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      color: var(--color-green);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--color-bg-dark);
+      color: rgba(245, 240, 232, 0.6);
+      padding: var(--space-lg) var(--space-md) var(--space-md);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .footer-logo { font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-text-light); }
+    .footer-logo span { color: var(--color-amber); }
+
+    .footer-links { display: flex; gap: var(--space-md); list-style: none; }
+    .footer-links a { color: rgba(245, 240, 232, 0.5); transition: color var(--transition); }
+    .footer-links a:hover { color: var(--color-text-light); }
+
+
+    /* ============================================================
+       ABOUT US SECTION
+    ============================================================ */
+    #aboutus { background-color: var(--color-bg-alt); }
+
+    .aboutus-section { padding: var(--space-xl) var(--space-md); }
+
+    .aboutus-header { text-align: center; max-width: 640px; margin: 0 auto var(--space-xl); }
+    .aboutus-intro-text { font-size: 1.05rem; color: var(--color-text-muted); line-height: 1.8; margin-top: var(--space-sm); }
+
+    .aboutus-story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: center;
+      margin-bottom: var(--space-xl);
+    }
+
+    .aboutus-story-img { position: relative; height: 380px; border-radius: var(--radius-lg); overflow: visible; }
+    .aboutus-story-img img { border-radius: var(--radius-lg); }
+
+    .aboutus-story-badge {
+      position: absolute;
+      bottom: -16px; right: -16px;
+      background: var(--color-green);
+      color: white;
+      border-radius: var(--radius-md);
+      padding: var(--space-sm) var(--space-md);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .aboutus-badge-year { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 400; line-height: 1; }
+    .aboutus-badge-city { font-size: 0.75rem; opacity: 0.85; }
+
+    .aboutus-story-text h3.aboutus-story-heading {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: var(--color-text);
+      margin-bottom: var(--space-sm);
+    }
+
+    .aboutus-story-text p { font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.8; }
+
+    .aboutus-values {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+
+    .aboutus-value {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--color-green);
+      background: var(--color-green-pale);
+      padding: 0.4rem 0.9rem;
+      border-radius: var(--radius-pill);
+    }
+
+    .aboutus-value-icon { font-size: 1rem; }
+
+    .aboutus-details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: var(--space-md);
+    }
+
+    .aboutus-detail-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--color-border);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .aboutus-detail-bg-img {
+      height: 240px;
+      background-size: cover;
+      background-position: center;
+      flex-shrink: 0;
+    }
+
+    .aboutus-detail-content {
+      padding: var(--space-md);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .aboutus-detail-icon { display: none; }
+
+    .aboutus-detail-title {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--color-text);
+      margin-bottom: var(--space-sm);
+      line-height: 1.2;
+    }
+
+    .aboutus-detail-text { font-size: 1.05rem; color: var(--color-text-muted); line-height: 1.8; margin-bottom: var(--space-sm); }
+
+    .aboutus-location-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: var(--space-sm);
+    }
+
+    .aboutus-chip {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--color-amber);
+      background: var(--color-amber-light);
+      padding: 0.2rem 0.7rem;
+      border-radius: var(--radius-pill);
+    }
+
+    .aboutus-services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-sm);
+    }
+
+    .aboutus-service {
+      background: white;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--color-border);
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .aboutus-service:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+
+    .aboutus-service-img {
+      height: 110px;
+      background-size: cover;
+      background-position: center;
+      flex-shrink: 0;
+    }
+
+    .aboutus-service-body { padding: var(--space-sm) var(--space-md) var(--space-md); flex: 1; }
+
+    .aboutus-service-icon { display: none; }
+
+    .aboutus-service h4,
+    .aboutus-service-body h4 {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--color-text);
+      margin-bottom: 0.35rem;
+    }
+
+    .aboutus-service p,
+    .aboutus-service-body p { font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.7; }
+
+    @media (max-width: 900px) {
+      .aboutus-story-grid { grid-template-columns: 1fr; }
+      .aboutus-story-img { height: 260px; }
+      .aboutus-story-badge { right: var(--space-sm); bottom: var(--space-sm); position: absolute; }
+      .aboutus-details-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .aboutus-services-grid { grid-template-columns: 1fr; }
+      .aboutus-values { gap: var(--space-xs); }
+    }
+
+    /* ============================================================
+       TESTIMONIALS — Full Redesign
+    ============================================================ */
+
+    #testimonials { position: relative; }
+
+    .testi-top-wave {
+      width: 100%;
+      height: 60px;
+      background: var(--color-bg-alt);
+      clip-path: ellipse(55% 100% at 50% 0%);
+    }
+
+    .testi-section {
+      background: var(--color-bg-dark);
+      padding: 0 var(--space-md) var(--space-xl);
+    }
+
+    .testi-header { text-align: center; max-width: 600px; margin: 0 auto var(--space-xl); padding-top: var(--space-lg); }
+
+    .testi-subtext { font-size: 1rem; color: rgba(245, 240, 232, 0.55); line-height: 1.8; margin-top: var(--space-sm); }
+
+    /* Featured card */
+    .testi-featured {
+      background: linear-gradient(135deg, rgba(74, 103, 65, 0.25) 0%, rgba(200, 151, 106, 0.15) 100%);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md) var(--space-lg);
+      margin-bottom: var(--space-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .testi-featured::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--color-green), var(--color-amber));
+    }
+
+    .testi-open-quote {
+      font-family: var(--font-serif);
+      font-size: 6rem;
+      line-height: 0.6;
+      color: var(--color-green);
+      opacity: 0.4;
+      margin-bottom: var(--space-sm);
+    }
+
+    .testi-featured-quote blockquote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-style: italic;
+      color: rgba(245,240,232,0.9);
+      line-height: 1.65;
+      margin-bottom: var(--space-md);
+    }
+
+    .testi-featured-author {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .testi-avatar {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .testi-avatar-green  { background: var(--color-green); }
+    .testi-avatar-amber  { background: var(--color-amber); }
+    .testi-avatar-purple { background: #8A7AB4; }
+    .testi-avatar-teal   { background: #4A8A8A; }
+    .testi-avatar-rose   { background: #B47A8A; }
+    .testi-avatar-indigo { background: #5A6AB4; }
+
+    .testi-name { font-size: 0.95rem; font-weight: 500; color: var(--color-text-light); }
+    .testi-role { font-size: 0.78rem; color: rgba(245,240,232,0.5); }
+    .testi-stars { color: var(--color-amber); font-size: 0.85rem; margin-top: 2px; letter-spacing: 1px; }
+
+    .testi-remedy-tag {
+      margin-left: auto;
+      background: var(--color-green);
+      color: white;
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--radius-pill);
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    /* Grid of 5 smaller cards */
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-sm);
+      margin-bottom: var(--space-xl);
+    }
+
+    .testi-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .testi-card:hover { background: rgba(255,255,255,0.09); transform: translateY(-4px); }
+
+    .testi-card-top { display: flex; align-items: center; justify-content: space-between; }
+
+    .testi-tag {
+      font-size: 0.68rem;
+      font-weight: 500;
+      color: var(--color-amber);
+      background: rgba(200,151,106,0.15);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+    }
+
+    .testi-card-quote {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      font-style: italic;
+      color: rgba(245,240,232,0.8);
+      line-height: 1.7;
+      flex: 1;
+    }
+
+    .testi-card-author { display: flex; align-items: center; gap: 0.75rem; }
+    .testi-card-author .testi-avatar { width: 36px; height: 36px; }
+
+    /* Summary bar */
+    .testi-summary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xl);
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md) var(--space-xl);
+      flex-wrap: wrap;
+    }
+
+    .testi-summary-item { text-align: center; }
+
+    .testi-summary-num {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 400;
+      color: var(--color-amber);
+      line-height: 1;
+    }
+
+    .testi-summary-label { font-size: 0.78rem; color: rgba(245,240,232,0.5); margin-top: 4px; display: block; }
+
+    .testi-summary-divider { width: 1px; height: 48px; background: rgba(255,255,255,0.12); }
+
+    @media (max-width: 900px) {
+      .testi-grid { grid-template-columns: repeat(2, 1fr); }
+      .testi-featured { padding: var(--space-md); }
+    }
+
+    @media (max-width: 600px) {
+      .testi-grid { grid-template-columns: 1fr; }
+      .testi-featured-quote blockquote { font-size: 1.1rem; }
+      .testi-summary { gap: var(--space-md); padding: var(--space-md); }
+      .testi-summary-divider { width: 80%; height: 1px; }
+      .testi-remedy-tag { margin-left: 0; margin-top: var(--space-xs); }
+      .testi-top-wave { height: 36px; }
+    }
+
+    /* ============================================================
+       CONTACT US SECTION
+       ============================================================ */
+    #contactus { background: var(--color-bg-alt); }
+
+    .contactus-section { padding: var(--space-xl) var(--space-md); }
+
+    .contactus-header { text-align: center; max-width: 580px; margin: 0 auto var(--space-xl); }
+
+    .contactus-subtext { font-size: 1rem; color: var(--color-text-muted); line-height: 1.8; margin-top: var(--space-sm); }
+
+    .contactus-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    /* The Main Container */
+/* The Main Container */
+.life {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Creates space between Name, Email, and Message boxes */
+}
+
+/* The wrapper for each Label + Input */
+.life-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Space between the label text and the input box */
+    width: 100%;
+}
+
+/* Label Styling - Making them readable */
+.life-box label {
+    font: sans-serif;
+    font-size: 1rem;
+    color: #5d6d54;
+    font-weight: 600;
+    display: block; /* Ensures it sits on its own line */
+}
+
+/* Input and Textarea Styling - Adding HEIGHT and PADDING */
+.life-box input, 
+.life-box textarea {
+    width: 100%;
+    padding: 12px 15px; /* Gives the text inside breathing room */
+    border: 1px solid #d1ccc0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 1rem;
+    outline: none;
+    box-sizing: border-box; /* Prevents input from overflowing */
+}
+
+/* Ensuring inputs have enough height */
+.life-box input {
+    height: 45px; 
+}
+
+/* Focus state for a premium feel */
+.life-box input:focus, 
+.life-box textarea:focus {
+    border-color: #5d6d54;
+    box-shadow: 0 0 0 3px rgba(93, 109, 84, 0.1);
+}
+
+/* The Button - Keep your pill shape but add a margin-top */
+.life-btn {
+    background-color: #5d6d54;
+    color: white;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start;
+    margin-top: 15px; /* Pushes button away from the message box */
+    transition: all 0.3s ease;
+}
+
+.life-btn:hover {
+    background-color: #4a5743;
+    transform: translateY(-2px);
+}
+
+/* The wrapper for each input/label */
+.life-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Label - Small, clean, and elegant */
+.life-box label {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.9rem;
+    color: #5d6d54;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Input and Textarea - The "Organic" Look */
+.life-field {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1.5px solid #e8e3d9; /* Soft earth tone border */
+    border-radius: 15px; /* Curvy, modern corners */
+    background-color: #ffffff;
+    font-family: sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease-in-out;
+    outline: none;
+}
+
+/* Hover & Focus Effects */
+.life-field:hover {
+    border-color: #d1ccc0;
+}
+
+.life-field:focus {
+    border-color: #5d6d54;
+    background-color: #fff;
+    box-shadow: 0 8px 20px rgba(93, 109, 84, 0.1);
+}
+
+/* Specific styling for the message area */
+textarea.life-field {
+    min-height: 140px;
+    line-height: 1.6;
+    resize: none;
+}
+
+/* The "Life" Submit Button */
+.life-btn {
+    background-color: #5d6d54;
+    color: #ffffff;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start; /* Prevents stretching */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(93, 109, 84, 0.2);
+}
+
+.life-btn:hover {
+    background-color: #4a5743;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(93, 109, 84, 0.3);
+}
+
+    .contactus-info { display: flex; flex-direction: column; gap: var(--space-sm); }
+
+    .contactus-info-card {
+      display: flex;
+      align-items: stretch;
+      background: white;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--color-border);
+      transition: transform var(--transition), box-shadow var(--transition);
+      overflow: hidden;
+    }
+
+    .contactus-info-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
+    .contactus-info-img {
+      width: 90px;
+      flex-shrink: 0;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .contactus-info-text {
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .contactus-info-icon { display: none; }
+
+    .contactus-info-label { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-amber); margin-bottom: 4px; }
+
+    .contactus-info-value { font-size: 1rem; font-weight: 500; color: var(--color-text); display: block; }
+
+    a.contactus-info-value:hover { color: var(--color-green); }
+
+    .contactus-info-hours { font-size: 0.78rem; color: var(--color-text-muted); margin-top: 2px; }
+
+    .contactus-social { background: white; border-radius: var(--radius-lg); padding: var(--space-md); box-shadow: var(--shadow-sm); border: 1px solid var(--color-border); }
+
+    .contactus-social-label { font-size: 0.78rem; font-weight: 500; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: var(--space-sm); }
+
+    .contactus-social-links { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
+
+    .contactus-social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--color-green);
+      background: var(--color-green-pale);
+      padding: 0.45rem 1rem;
+      border-radius: var(--radius-pill);
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .contactus-social-btn:hover { background: var(--color-green); color: white; }
+
+    /* Form */
+    .contactus-form-wrap { position: sticky; top: calc(var(--nav-height) + var(--space-md)); }
+
+    .contactus-form-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--color-border);
+    }
+
+    .contactus-form-title {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 500;
+      color: var(--color-text);
+      margin-bottom: 0.25rem;
+    }
+
+    .contactus-form-subtitle { font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: var(--space-md); }
+
+    .cform { display: flex; flex-direction: column; gap: var(--space-sm); }
+
+    .cform-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
+
+    .cform-group { display: flex; flex-direction: column; gap: 0.35rem; }
+
+    .cform-label { font-size: 0.82rem; font-weight: 500; color: var(--color-text); }
+
+    .cform-required { color: var(--color-amber); }
+
+    .cform-input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1.5px solid var(--color-border);
+      border-radius: var(--radius-md);
+      background: var(--color-bg);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      color: var(--color-text);
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .cform-input:focus {
+      border-color: var(--color-green-light);
+      box-shadow: 0 0 0 3px rgba(74, 103, 65, 0.08);
+    }
+
+    .cform-input::placeholder { color: var(--color-text-muted); }
+
+    .cform-textarea { resize: vertical; min-height: 100px; border-radius: var(--radius-md); }
+
+    .cform-submit { margin-top: var(--space-xs); }
+
+    .cform-note { font-size: 0.8rem; color: var(--color-text-muted); }
+
+    @media (max-width: 900px) {
+      .contactus-grid { grid-template-columns: 1fr; }
+      .contactus-form-wrap { position: static; }
+    }
+
+    @media (max-width: 600px) {
+      .cform-row { grid-template-columns: 1fr; }
+      .contactus-form-card { padding: var(--space-md); }
+    }
+
+    /* Animation initial states — visible by default, GSAP overrides if loaded */
+    .fade-up { opacity: 1; transform: translateY(0); }
+    .fade-in { opacity: 1; }
+    .gsap-loading { visibility: visible; }
+
+    /* Only hide for animation when GSAP is confirmed available */
+    .gsap-ready .fade-up { opacity: 0; transform: translateY(40px); }
+    .gsap-ready .fade-in { opacity: 0; }
+    .gsap-ready .gsap-loading { visibility: hidden; }
+  </style>
+</head>
+
+<body>
+
+  <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Dil Se Ghar Tak home">
+        Dil Se <span>Ghar</span> Tak
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#aboutus">About Us</a></li>
+        <li><a href="#remedies">Remedies</a></li>
+        <li><a href="#beauty">Beauty</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contactus">Contact</a></li>
+        <li><a href="#newsletter" class="nav-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Hero — Welcome to Dil Se Ghar Tak">
+    <div class="hero-bg-pattern" aria-hidden="true"></div>
+    <div class="hero-bg-circle" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow gsap-loading">Ancient Wisdom · Modern Living</div>
+        <h1 class="hero-title">
+          <span class="line"><span class="line-inner gsap-loading">Wellness rooted</span></span>
+          <span class="line"><span class="line-inner gsap-loading">in <em>generations</em></span></span>
+          <span class="line"><span class="line-inner gsap-loading">of care.</span></span>
+        </h1>
+        <p class="hero-desc fade-up">
+          From Dadi's kitchen to your daily ritual — trusted home remedies,
+          natural beauty treatments, and Ayurvedic wisdom, curated for the
+          health-conscious professional.
+        </p>
+        <div class="hero-actions fade-up">
+          <a href="#remedies" class="btn-primary">
+            Explore Remedies
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#about" class="btn-secondary">Our Philosophy</a>
+        </div>
+        <div class="hero-stats fade-up">
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="200">0</div>
+            <div class="hero-stat-label">+ Remedies</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="50">0</div>
+            <div class="hero-stat-label">+ Ingredients</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="12">0</div>
+            <div class="hero-stat-label">K+ Happy readers</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card fade-up">
+          <div class="hero-card-tag">Featured</div>
+          <div class="hero-card-image">
+            <img
+              src="https://sheshaayurveda.com/cdn/shop/files/wild_turmeric_or_yellow_skin_brightening_kasturi_manjal_shesha_ayurveda.jpg?v=1747207111&width=1445"
+              alt="Turmeric Glow Tonic — a golden Ayurvedic skin remedy"
+              style="width:100%; height:100%; object-fit:cover; border-radius: var(--radius-md);"
+            />
+          </div>
+          <h3 class="hero-card-title">Turmeric Glow Tonic</h3>
+          <p class="hero-card-sub">Ancient Ayurvedic skin remedy</p>
+          <div class="hero-card-footer">
+            <div class="hero-card-rating">★★★★★</div>
+            <div class="hero-card-reviews">4.9 · 312 reviews</div>
+          </div>
+        </div>
+        <div class="hero-badge">
+          <div class="hero-badge-number">5000+</div>
+          <div class="hero-badge-text">Years of wisdom</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US -->
+  <section id="aboutus" aria-labelledby="aboutus-title">
+    <div class="aboutus-section">
+      <div class="container">
+
+        <!-- Header -->
+        <div class="aboutus-header fade-up">
+          <p class="section-label">About Us</p>
+          <h2 class="section-title" id="aboutus-title">We are <em>Dil Se Ghar Tak</em></h2>
+          <p class="aboutus-intro-text">A wellness startup born in the heart of India, on a mission to bring the wisdom of our grandmothers into the modern home — digitally, accessibly, and with love.</p>
+        </div>
+
+        <!-- Story + Image -->
+        <div class="aboutus-story-grid">
+          <div class="aboutus-story-img fade-in">
+            <img src="https://www.ayurvedacollege.com/wp-content/uploads/2017/07/HathaYoga.jpg" alt="Our story — Indian kitchen roots" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg);"/>
+            <div class="aboutus-story-badge">
+              <span class="aboutus-badge-year">Est. 2012</span>
+              <span class="aboutus-badge-city">New Delhi, India</span>
+            </div>
+          </div>
+          <div class="aboutus-story-text fade-up">
+            <h3 class="aboutus-story-heading">Our Story</h3>
+            <p>Dil Se Ghar Tak was founded in 2022 by a team of wellness enthusiasts, Ayurvedic researchers, and digital creators who all shared one observation: the most powerful healing traditions in the world were being forgotten, buried under trending supplements and expensive wellness products.</p>
+            <p style="margin-top:1rem;">We set out to change that — digitising generations of home remedies, verifying them with modern science, and presenting them beautifully for a generation that deserves both tradition and clarity.</p>
+            <div class="aboutus-values">
+              <div class="aboutus-value">
+                <span class="aboutus-value-icon">🌿</span>
+                <span>100% Plant-Based</span>
+              </div>
+              <div class="aboutus-value">
+                <span class="aboutus-value-icon">🔬</span>
+                <span>Scientifically Verified</span>
+              </div>
+              <div class="aboutus-value">
+                <span class="aboutus-value-icon">❤️</span>
+                <span>Made with Intention</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Location + Services -->
+        <div class="aboutus-details-grid">
+
+          <!-- Location card -->
+          <div class="aboutus-detail-card fade-up">
+            <div class="aboutus-detail-bg-img" style="background-image:url('https://balanceboatblob.blob.core.windows.net/balancegurus/uploads/listings%2F2024%2F03%2F22%2Fayuryoga%20eco%20ashram%20mysore%20india41711102940.jpeg?se=3026-01-14T12:43:41Z&sv=2024-08-04&sr=b&sig=BrS3e9ZLHcy7h1e1jiACbraQYkioAtWBIZHKcBfY43s%3D&sp=r');"></div>
+            <div class="aboutus-detail-content">
+              <h3 class="aboutus-detail-title">Our Location</h3>
+              <p class="aboutus-detail-text">Headquartered in <strong>New Delhi, India</strong> — in the city where tradition and modernity collide every day. Our content team works across Delhi, Mumbai, Bengaluru, and Chennai to bring you the richest regional wellness perspectives from every corner of India.</p>
+              <div class="aboutus-location-chips">
+                <span class="aboutus-chip">New Delhi (HQ)</span>
+                <span class="aboutus-chip">Mumbai</span>
+                <span class="aboutus-chip">Bengaluru</span>
+                <span class="aboutus-chip">Chennai</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Services cards -->
+          <div class="aboutus-services-grid">
+            <div class="aboutus-service fade-up">
+              <div class="aboutus-service-img" style="background-image:url('https://images.unsplash.com/photo-1625053376622-e462848c453f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8b2xkJTIwbGlicmFyeXxlbnwwfHwwfHx8MA%3D%3D');"></div>
+              <div class="aboutus-service-body">
+                <h4>Remedy Library</h4>
+                <p>200+ curated home remedies spanning immunity, digestion, skin, hair, stress relief, and more — each with full context and preparation instructions.</p>
+              </div>
+            </div>
+            <div class="aboutus-service fade-up">
+              <div class="aboutus-service-img" style="background-image:url('https://img.freepik.com/free-photo/wellness-diet-plan-healthy-living-icon_53876-121317.jpg?semt=ais_hybrid&w=740&q=80');"></div>
+              <div class="aboutus-service-body">
+                <h4>Wellness Guidance</h4>
+                <p>Personalised wellness content based on your health concerns, season, and body type — following the Ayurvedic tradition of individual care.</p>
+              </div>
+            </div>
+            <div class="aboutus-service fade-up">
+              <div class="aboutus-service-img" style="background-image:url('https://marketplace.canva.com/EAFO-opW4Rw/1/0/1131w/canva-beige-and-gold-modern-feminine-business-email-newsletter-hP5DyZaOmfE.jpg');"></div>
+              <div class="aboutus-service-body">
+                <h4>Weekly Newsletter</h4>
+                <p>A carefully researched remedy delivered every week to 12,000+ subscribers — bite-sized, practical, and beautifully written.</p>
+              </div>
+            </div>
+            <div class="aboutus-service fade-up">
+              <div class="aboutus-service-img" style="background-image:url('https://blog.bigbasket.com/wp-content/uploads/2024/03/AdobeStock_716247180.jpeg');"></div>
+              <div class="aboutus-service-body">
+                <h4>Beauty Rituals</h4>
+                <p>Ancient Indian skincare and haircare practices, adapted for the modern professional with clear, minimal, sustainable routines.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section id="about" aria-labelledby="about-title">
+
+    <!-- Full-bleed cinematic banner with quote overlay -->
+    <div class="about-banner">
+      <!-- IMAGE: About / Our Philosophy Section — Full-bleed cinematic photo.
+           Ideal: warm-lit Indian kitchen at dawn — hands kneading dough, or an elder
+           pouring spiced milk, or herbs spread on a stone grinding surface.
+           Colours: earthy amber, deep green, warm shadow. Aspect ratio: ~16:9 or wider. -->
+      <img
+        class="about-banner-img"
+        src="https://wallpaperaccess.com/full/2996865.jpg"
+        alt="A warm Indian kitchen — the origin of every remedy on Dil Se Ghar Tak"
+      />
+      <div class="about-banner-scrim" aria-hidden="true"></div>
+      <div class="about-banner-quote fade-in">
+        <blockquote>
+          "The greatest medicine of all is teaching<br>people how not to need it."
+        </blockquote>
+        <cite>— Hippocrates, echoed in Ayurveda</cite>
+      </div>
+    </div>
+
+    <!-- Section body -->
+    <div class="about-body-wrap">
+
+      <!-- Intro: headline left, paragraphs right -->
+      <div class="about-intro">
+        <div class="about-intro-left">
+          <p class="section-label fade-up">Our Philosophy</p>
+          <h2 class="section-title fade-up" id="about-title">
+            Where <em>tradition</em><br>meets intention.
+          </h2>
+        </div>
+        <div class="about-intro-right">
+          <p class="about-body-text fade-up">
+            Dil Se Ghar Tak was born from a simple belief: that the most powerful
+            healing has always lived in our homes. Before pharmaceuticals, before
+            wellness apps — there was the kitchen, the garden, and a grandmother
+            who knew exactly what to do.
+          </p>
+          <p class="about-body-text fade-up">
+            We curate and contextualise these time-tested practices for the
+            modern professional — respecting the science, honouring the tradition,
+            and making it genuinely usable in your daily life.
+          </p>
+        </div>
+      </div>
+
+      <!-- Four pillars — horizontal ruled strip -->
+      <p class="about-pillars-heading fade-up">Four principles we live by</p>
+      <div class="about-pillars">
+
+        <div class="about-pillar fade-up">
+          <!-- IMAGE: Pillar 1 — Plant-Based
+               Fresh tulsi or herb sprig, mortar and pestle, or green botanical close-up.
+               Square crop, 52×52px display size. -->
+          <div class="about-pillar-thumb">
+            <img src="https://assets.architecturaldigest.in/photos/68fe72c9534ea318faf49d51/16:9/w_1616,h_909,c_limit/AD%20HorizontalFeature%20%20(3).jpg" alt="Plant-Based"/>
+          </div>
+          <div class="about-pillar-title">Plant-Based</div>
+          <p class="about-pillar-desc">Every remedy uses ingredients found in an Indian kitchen or garden.</p>
+        </div>
+
+        <div class="about-pillar fade-up">
+          <!-- IMAGE: Pillar 2 — Research-Backed
+               Open Ayurvedic text, notebook with botanical sketches, or a page of handwritten notes.
+               Square crop, 52×52px display size. -->
+          <div class="about-pillar-thumb">
+            <img src="https://img.freepik.com/premium-photo/hindu-scriptures-open-ornate-stand_1079150-130914.jpg" alt="Research-Backed"/>
+          </div>
+          <div class="about-pillar-title">Research-Backed</div>
+          <p class="about-pillar-desc">Traditional knowledge cross-referenced with modern scientific evidence.</p>
+        </div>
+
+        <div class="about-pillar fade-up">
+          <!-- IMAGE: Pillar 3 — Time-Efficient
+               Small hourglass, quick-prep kitchen scene, or a timer on a wood surface.
+               Square crop, 52×52px display size. -->
+          <div class="about-pillar-thumb">
+            <img src="https://media.gettyimages.com/id/2176638123/video/alternative-medicine-herbal-therapy.jpg?s=640x640&k=20&c=xuie9abOQRJvUlln3R5NyoTUpH23yB5FZT0T3mArVX0=" alt="Time-Efficient"/>
+          </div>
+          <div class="about-pillar-title">Time-Efficient</div>
+          <p class="about-pillar-desc">Rituals designed for busy professionals — under 10 minutes each.</p>
+        </div>
+
+        <div class="about-pillar fade-up">
+          <!-- IMAGE: Pillar 4 — Community-Tested
+               Joined hands, a circle of women sharing recipes, or a community gathering.
+               Square crop, 52×52px display size. -->
+          <div class="about-pillar-thumb">
+            <img src="https://t3.ftcdn.net/jpg/03/48/19/58/360_F_348195842_u4zUHo3BIygBoSItgHSrNGa6aUPLyRXi.jpg" alt="Community-Tested"/>
+          </div>
+          <div class="about-pillar-title">Community-Tested</div>
+          <p class="about-pillar-desc">Verified by thousands of readers across India and the diaspora.</p>
+        </div>
+
+      </div>
+
+      <!-- Stat strip -->
+      <div class="about-stats-strip">
+        <div class="about-stat-item fade-up">
+          <span class="about-stat-num" data-count="200">0</span>
+          <span class="about-stat-label">Remedies curated</span>
+        </div>
+        <div class="about-stat-item fade-up">
+          <span class="about-stat-num" data-count="5000">0</span>
+          <span class="about-stat-label">Years of wisdom</span>
+        </div>
+        <div class="about-stat-item fade-up">
+          <span class="about-stat-num" data-count="12">0</span>
+          <span class="about-stat-label">K+ happy readers</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- REMEDIES -->
+  <section id="remedies" class="section" aria-labelledby="remedies-title">
+    <div class="remedies-header">
+      <div>
+        <p class="section-label fade-up">Remedy Library</p>
+        <h2 class="section-title fade-up" id="remedies-title">Dadi ke <em>Nuskhe</em></h2>
+      </div>
+      <p class="section-subtitle fade-up" style="max-width:320px; text-align:right;">
+        Scroll to browse 200+ time-tested remedies, sorted by concern.
+      </p>
+    </div>
+    <div class="remedies-scroll-track" id="remedies-track" role="list" aria-label="Remedy cards">
+      <article class="remedy-card" role="listitem">
+        <!-- IMAGE: Remedy Card 1 — Honey-Tulsi Kadha (Immunity) — A steaming cup of dark golden kadha with tulsi leaves and a honey dipper on a wooden surface) -->
+        <div class="remedy-card-image"><img src="https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-116933036/116933036.jpg" alt="Honey-Tulsi Kadha" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Immunity</p>
+          <h3 class="remedy-title">Honey-Tulsi Kadha</h3>
+          <p class="remedy-desc">A warming decoction of tulsi, ginger, and raw honey that strengthens respiratory immunity.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>10 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 2 out of 3">
+              <span class="difficulty-dot filled"></span><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <!-- IMAGE: Remedy Card 2 — Golden Haldi Doodh (Sleep) — A warm glass of turmeric milk with a sprinkle of spice on top, soft candlelit background) -->
+        <div class="remedy-card-image"><img src="https://brownliving.in/cdn/shop/files/haldi-doodh-masala-golden-milk-blend-for-turmeric-latte-hm1jar070-salt-vault-4537093.jpg?v=1764771853&width=2000" alt="Golden Haldi Doodh" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Sleep</p>
+          <h3 class="remedy-title">Golden Haldi Doodh</h3>
+          <p class="remedy-desc">The classic turmeric milk — anti-inflammatory, calming, and a natural sleep inducer.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>5 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3">
+              <span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <!-- IMAGE: Remedy Card 3 — Ajwain Pani (Digestion) — A clear glass of warm carom seed water with ajwain seeds at the bottom, minimalist overhead shot) -->
+        <div class="remedy-card-image"><img src="https://c.ndtvimg.com/2024-06/t8c0aum_ajwain-water_625x300_26_June_24.jpg?im=FeatureCrop,algorithm=dnn,width=1200,height=738" alt="Ajwain Pani" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Digestion</p>
+          <h3 class="remedy-title">Ajwain Pani</h3>
+          <p class="remedy-desc">Carom seed water — a post-meal ritual for bloating, acidity, and sluggish digestion.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>3 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3">
+              <span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <!-- IMAGE: Remedy Card 4 — Ashwagandha Chai (Stress Relief) — A ceramic mug of spiced chai with ashwagandha powder and star anise, rustic Indian kitchen background) -->
+        <div class="remedy-card-image"><img src="https://sarivaa.com/cdn/shop/products/IMG_6264.jpg?v=1685579596" alt="Ashwagandha Chai" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Stress Relief</p>
+          <h3 class="remedy-title">Ashwagandha Chai</h3>
+          <p class="remedy-desc">An adaptogenic chai blend that reduces cortisol, combats fatigue, and steadies the mind.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>8 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 2 out of 3">
+              <span class="difficulty-dot filled"></span><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <!-- IMAGE: Remedy Card 5 — Neem-Methi Hair Oil (Hair Care) — A small dark glass bottle of hair oil with neem leaves and fenugreek seeds scattered around it) -->
+        <div class="remedy-card-image"><img src="https://m.media-amazon.com/images/I/71r386r1GQS._AC_UF1000,1000_QL80_.jpg" alt="Neem-Methi Hair Oil" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Hair Care</p>
+          <h3 class="remedy-title">Neem-Methi Hair Oil</h3>
+          <p class="remedy-desc">A scalp treatment using neem leaves and fenugreek seeds to control dandruff and promote growth.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>15 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 3 out of 3">
+              <span class="difficulty-dot filled"></span><span class="difficulty-dot filled"></span><span class="difficulty-dot filled"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <!-- IMAGE: Remedy Card 6 — Morning Nimbu Pani (Detox) — A glass of warm lemon water with a slice of lemon and pinch of rock salt on a morning breakfast table) -->
+        <div class="remedy-card-image"><img src="https://www.cookwithmanali.com/wp-content/uploads/2022/06/Nimbu-Paani.jpg" alt="Morning Nimbu Pani" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Detox</p>
+          <h3 class="remedy-title">Morning Nimbu Pani</h3>
+          <p class="remedy-desc">Warm lemon water with a pinch of rock salt and cumin — the simplest daily detox ritual.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>2 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3">
+              <span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <!-- IMAGE: Remedy Card 7 — Steam Inhalation (Respiratory) — A bowl of steaming eucalyptus and camphor water, person leaning over with a towel, calming home setting) -->
+        <div class="remedy-card-image"><img src="https://i.herbalreality.com/wp-content/uploads/2023/04/21123141/How-to-make-a-herbal-steam-inhalation-scaled.jpg" alt="Steam Inhalation" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Respiratory</p>
+          <h3 class="remedy-title">Steam Inhalation</h3>
+          <p class="remedy-desc">Eucalyptus and camphor steam — instant relief for congestion and sinus pressure.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>10 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3">
+              <span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://t3.ftcdn.net/jpg/06/63/81/44/360_F_663814462_TnCkohFDBAUymgvV52R0Pe61WOHxZ6Il.jpg" alt="Triphala Churna" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Gut Health</p>
+          <h3 class="remedy-title">Triphala Churna</h3>
+          <p class="remedy-desc">A three-fruit Ayurvedic powder — amalaki, bibhitaki, haritaki — that gently cleanses and tones the digestive tract.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>2 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://as1.ftcdn.net/jpg/05/26/23/18/1000_F_526231819_oD1Ra1L3AKyCNqRxZDOVWlTUVZbrinSl.jpg" alt="Ginger-Jaggery Kadha" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Cold & Flu</p>
+          <h3 class="remedy-title">Ginger-Jaggery Kadha</h3>
+          <p class="remedy-desc">A potent blend of fresh ginger, jaggery, and black pepper — the first line of defence against seasonal cold and fever.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>8 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://t3.ftcdn.net/jpg/17/97/82/94/360_F_1797829435_BKF9qzhkOoSaKF6uezJqQLfC48IhuXSq.jpg" alt="Amla Juice Shot" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Immunity</p>
+          <h3 class="remedy-title">Amla Juice Shot</h3>
+          <p class="remedy-desc">Indian gooseberry juice — one of the richest natural sources of Vitamin C, taken daily for immunity, skin, and hair strength.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>3 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/post_attachments/uploads/2022/11/Mulethi-tea-1669126300.jpg" alt="Mulethi Root Tea" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Throat Care</p>
+          <h3 class="remedy-title">Mulethi Root Tea</h3>
+          <p class="remedy-desc">Liquorice root tea that soothes sore throats, reduces inflammation, and acts as a natural expectorant for chest congestion.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>7 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://www.datocms-assets.com/130025/1714765919-f008f518-8cf9-45d5-913b-bb984edd05a1.jpg?auto=format,compress&w=800" alt="Coconut Oil Pulling" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Oral Health</p>
+          <h3 class="remedy-title">Coconut Oil Pulling</h3>
+          <p class="remedy-desc">An ancient Ayurvedic practice of swishing coconut oil to eliminate bacteria, whiten teeth, and improve gum health naturally.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>15 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://media.istockphoto.com/id/2229321288/photo/jeera-water-indiantraditional-drink.jpg?s=612x612&w=0&k=20&c=uWIKVcmkLKBenWao2MY478AZbRGMKoK-knYUS4kR9tc=" alt="Jeera Water" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Weight Management</p>
+          <h3 class="remedy-title">Jeera Water</h3>
+          <p class="remedy-desc">Cumin-infused water consumed on an empty stomach — a metabolism booster that aids fat burning and reduces water retention.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>5 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://garrysun.com/cdn/shop/files/Front_9_fcb1ab2d-5b14-4ca0-971c-62b78b95fd2f.png?v=1755860352" alt="Brahmi Ghee" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Brain Health</p>
+          <h3 class="remedy-title">Brahmi Ghee</h3>
+          <p class="remedy-desc">Clarified butter infused with Brahmi — a powerful nootropic that sharpens memory, reduces anxiety, and supports deep focus.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>20 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 3 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot filled"></span><span class="difficulty-dot filled"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://t4.ftcdn.net/jpg/15/46/03/81/360_F_1546038177_ixedzaWBBarlKqbxgMWE5uUNiYAyv3DC.jpg" alt="Aloe Vera Juice" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Skin Health</p>
+          <h3 class="remedy-title">Aloe Vera Morning Juice</h3>
+          <p class="remedy-desc">Fresh aloe vera gel blended with water and a squeeze of lemon — a daily skin-clearing, gut-soothing ritual for inner glow.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>4 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://cdn.shopify.com/s/files/1/0251/6942/8589/files/61AB621C-4BD9-4ECD-8527-AF19F877D064.jpg?v=1758974432" alt="Moringa Leaf Powder" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Energy</p>
+          <h3 class="remedy-title">Moringa Leaf Powder</h3>
+          <p class="remedy-desc">The drumstick tree superfood — a teaspoon in warm water delivers iron, calcium, and amino acids for all-day vitality and strength.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>2 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="remedy-card" role="listitem">
+        <div class="remedy-card-image"><img src="https://m.media-amazon.com/images/I/71s1XkPsvOL._AC_UF1000,1000_QL80_.jpg" alt="Gulab Jal Eye Wash" style="width:100%;height:100%;object-fit:cover;"/></div>
+        <div class="remedy-card-body">
+          <p class="remedy-category">Eye Care</p>
+          <h3 class="remedy-title">Gulab Jal Eye Wash</h3>
+          <p class="remedy-desc">Pure rose water used as a gentle eye wash to relieve strain, redness, and dryness — a must after screen-heavy days.</p>
+          <div class="remedy-meta">
+            <span class="remedy-time"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-right:3px;"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5V6l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>3 min</span>
+            <div class="remedy-difficulty" aria-label="Difficulty: 1 out of 3"><span class="difficulty-dot filled"></span><span class="difficulty-dot"></span><span class="difficulty-dot"></span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="beauty" class="section" aria-labelledby="beauty-title">
+    <div class="container">
+      <div style="max-width: 600px; margin-bottom: var(--space-md);">
+        <p class="section-label fade-up">Beauty & Skincare</p>
+        <h2 class="section-title fade-up" id="beauty-title">Nourish from<br><em>the inside out.</em></h2>
+        <p class="section-subtitle fade-up">
+          Botanical rituals drawn from centuries of Indian skincare traditions —
+          no harsh chemicals, no complicated routines.
+        </p>
+      </div>
+      <div class="beauty-grid">
+        <article class="beauty-card fade-up">
+          <!-- IMAGE: Beauty Card 1 (Featured/Large) — Ubtan Face Mask (Signature Ritual) — A woman applying the yellow-golden ubtan paste to her face, or the paste in a bowl with rose petals and sandalwood) -->
+          <div class="beauty-card-thumb beauty-card-thumb-1"><img src="https://ibacosmetics.com/cdn/shop/files/Ubtan_Instant_Facial_3-in-1_Wash-Scrub-Mask-01.jpg?v=1744350726" alt="Ubtan Face Mask" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Signature Ritual</span>
+            <h3 class="beauty-card-title">Ubtan Face Mask</h3>
+            <p class="beauty-card-desc">The bridal preparation ritual — gram flour, turmeric, rose water, and sandalwood. Brightens, exfoliates, and leaves skin luminous. Used for centuries before weddings, now a weekly ritual for radiant skin.</p>
+          </div>
+        </article>
+        <article class="beauty-card fade-up">
+          <!-- IMAGE: Beauty Card 2 — Champi Massage Oil (Scalp Care) — Hands massaging oil into hair, or a small bowl of warm coconut/Ayurvedic oil with herbs on a wooden tray) -->
+          <div class="beauty-card-thumb beauty-card-thumb-2"><img src="https://img.forestessentialsindia.com/pub/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/8/9/8921_ayurvedic_body_massage_oil_narayana_200ml_front_1_1.png" alt="Champi Massage Oil" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Scalp Care</span>
+            <h3 class="beauty-card-title">Champi Massage Oil</h3>
+            <p class="beauty-card-desc">An Ayurvedic hot oil massage for the scalp that reduces stress and promotes hair growth.</p>
+          </div>
+        </article>
+        <article class="beauty-card fade-up">
+          <!-- IMAGE: Beauty Card 3 — Rose & Almond Eye Cream (Eye Care) — A small glass jar of pale cream surrounded by rose petals and almond slivers, soft natural light) -->
+          <div class="beauty-card-thumb beauty-card-thumb-3"><img src="https://www.skinbydrg.com/cdn/shop/articles/AFTER-INTRO.jpg?v=1677579250" alt="Rose & Almond Eye Cream" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Eye Care</span>
+            <h3 class="beauty-card-title">Rose & Almond Eye Cream</h3>
+            <p class="beauty-card-desc">Reduce dark circles and puffiness with this cooling homemade eye treatment.</p>
+          </div>
+        </article>
+        <article class="beauty-card fade-up">
+          <!-- IMAGE: Beauty Card 4 — Chandan Body Scrub (Body) — A jar of pale sandalwood and rice flour scrub, maybe with a sandalwood stick beside it, earthy neutral tones) -->
+          <div class="beauty-card-thumb beauty-card-thumb-4"><img src="https://media6.ppl-media.com/tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/312347/the-love-co-chandan-body-scrub-100gm_1_display_1657611536_e8fa364a.jpg" alt="Chandan Body Scrub" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Body</span>
+            <h3 class="beauty-card-title">Chandan Body Scrub</h3>
+            <p class="beauty-card-desc">Sandalwood and rice flour body polish that softens skin and reduces pigmentation.</p>
+          </div>
+        </article>
+        <article class="beauty-card fade-up">
+          <!-- IMAGE: Beauty Card 5 — Aloe-Vetiver Toner (Hydration) — A clear spray bottle of green-tinted toner beside a fresh aloe vera leaf and dried khus/vetiver roots) -->
+          <div class="beauty-card-thumb beauty-card-thumb-5"><img src="https://www.tattvalogy.com/cdn/shop/files/vetiver100mlfront.jpg?crop=center&height=2048&v=1713183344&width=2048" alt="Aloe-Vetiver Toner" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Hydration</span>
+            <h3 class="beauty-card-title">Aloe-Vetiver Toner</h3>
+            <p class="beauty-card-desc">A cooling, pore-tightening toner using aloe vera and khus (vetiver) for summer skin.</p>
+          </div>
+        </article>
+        <article class="beauty-card fade-up">
+          <div class="beauty-card-thumb beauty-card-thumb-6"><img src="https://smytten-image.gumlet.io/shop_item/WYD0026AB11.jpg" alt="Kesar Milk Face Pack" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Brightening</span>
+            <h3 class="beauty-card-title">Kesar Milk Face Pack</h3>
+            <p class="beauty-card-desc">Saffron-infused raw milk pack that visibly brightens complexion, reduces blemishes, and gives skin a warm, natural glow.</p>
+          </div>
+        </article>
+        <article class="beauty-card fade-up">
+          <div class="beauty-card-thumb beauty-card-thumb-7"><img src="https://innovist.com/cdn/shop/files/2_9_b7cb8ef4-c4c2-46e5-992f-380d70a6d207.jpg?v=1771318624" alt="Curry Leaf Hair Rinse" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Hair Growth</span>
+            <h3 class="beauty-card-title">Curry Leaf Hair Rinse</h3>
+            <p class="beauty-card-desc">A boiled curry leaf rinse that prevents premature greying, strengthens roots, and adds deep shine to dull, lifeless hair.</p>
+          </div>
+        </article>
+        <article class="beauty-card fade-up">
+          <div class="beauty-card-thumb beauty-card-thumb-8"><img src="https://assets.unileversolutions.com/v1/140377177.png" alt="Multani Mitti Clay Mask" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div class="beauty-card-body">
+            <span class="beauty-card-tag">Deep Cleanse</span>
+            <h3 class="beauty-card-title">Multani Mitti Clay Mask</h3>
+            <p class="beauty-card-desc">Fuller's earth mixed with rose water — the ultimate oil-control and deep-pore cleansing mask for acne-prone and oily skin types.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="howitworks" class="section" aria-labelledby="how-title">
+    <div class="container">
+      <div style="text-align: center; max-width: 540px; margin: 0 auto var(--space-xl);">
+        <p class="section-label fade-up">The Process</p>
+        <h2 class="section-title fade-up" id="how-title">Your wellness journey,<br><em>made simple.</em></h2>
+      </div>
+      <div class="how-wrapper">
+        <div class="how-sticky" aria-hidden="true">
+          <div class="how-visual-panel" id="how-visual" data-step="1">
+            <!-- IMAGE: How It Works Visual Panel — changes per step via JS below.
+                 Step 1 (Identify): A person browsing a wellness book or phone screen with herb illustrations.
+                 Step 2 (Read context): An open journal with botanical drawings and handwritten notes.
+                 Step 3 (Prepare): Hands measuring/mixing ingredients in a small bowl in a kitchen.
+                 Step 4 (Build ritual): A morning wellness tray with tonic, journal, and candle — daily ritual scene. -->
+            <img
+              id="how-visual-img"
+              src="https://media.post.rvohealth.io/wp-content/uploads/2024/02/Ayurvedic-header.jpg"
+              alt="Identify your concern"
+              style="width:100%; height:100%; object-fit:cover; border-radius: var(--radius-lg);"
+            />
+          </div>
+        </div>
+        <div class="how-steps" id="how-steps">
+          <div class="how-step active" data-step="1" data-emoji="🔍">
+            <div class="how-step-num" aria-hidden="true">01</div>
+            <div class="how-step-content">
+              <h3 class="how-step-title">Identify your concern</h3>
+              <p class="how-step-desc">Browse by health concern, ingredient, or body system. Our curated library makes it easy to find the right remedy for your specific need — from a morning cold to chronic fatigue.</p>
+            </div>
+          </div>
+          <div class="how-step" data-step="2" data-emoji="📋">
+            <div class="how-step-num" aria-hidden="true">02</div>
+            <div class="how-step-content">
+              <h3 class="how-step-title">Read the full context</h3>
+              <p class="how-step-desc">Each remedy comes with its historical origins, active botanical compounds, preparation method, and any contraindications — so you understand what you're doing and why it works.</p>
+            </div>
+          </div>
+          <div class="how-step" data-step="3" data-emoji="🧪">
+            <div class="how-step-num" aria-hidden="true">03</div>
+            <div class="how-step-content">
+              <h3 class="how-step-title">Prepare with confidence</h3>
+              <p class="how-step-desc">Follow simple, step-by-step instructions. All ingredients are commonly available in Indian kitchens and grocery stores. No special equipment needed.</p>
+            </div>
+          </div>
+          <div class="how-step" data-step="4" data-emoji="🌱">
+            <div class="how-step-num" aria-hidden="true">04</div>
+            <div class="how-step-content">
+              <h3 class="how-step-title">Build your ritual</h3>
+              <p class="how-step-desc">The real power is in consistency. Save your favourite remedies, set gentle reminders, and track how you feel over time. Wellness is not an event — it's a daily practice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (Customer Experiences) -->
+  <section id="testimonials" aria-labelledby="testimonials-title">
+    <div class="testi-top-wave" aria-hidden="true"></div>
+    <div class="testi-section">
+      <div class="container">
+        <div class="testi-header fade-up">
+          <p class="section-label">Customer Experiences</p>
+          <h2 class="section-title" id="testimonials-title" style="color:var(--color-text-light);">Real people,<br><em>real results.</em></h2>
+          <p class="testi-subtext">Over 12,000 readers have transformed their wellness routines with these ancient remedies. Here's what they experienced.</p>
+        </div>
+
+        <!-- Featured big card -->
+        <div class="testi-featured fade-up">
+          <div class="testi-featured-quote">
+            <div class="testi-open-quote" aria-hidden="true">"</div>
+            <blockquote>I've been doing the Haldi Doodh ritual every night for three months. My sleep quality has genuinely transformed — I fall asleep faster and wake up without that 3am anxiety spiral. I told my entire family, and now it's a household routine.</blockquote>
+          </div>
+          <div class="testi-featured-author">
+            <div class="testi-avatar testi-avatar-green">
+              <img src="https://img.freepik.com/premium-photo/young-indian-woman-face-closeup-cut-out-isolated_1187-367538.jpg?semt=ais_hybrid&w=740&q=80" alt="Priya Raghunathan" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"/>
+            </div>
+            <div>
+              <p class="testi-name">Priya Raghunathan</p>
+              <p class="testi-role">Product Manager, Bengaluru</p>
+              <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <div class="testi-remedy-tag">Haldi Doodh</div>
+          </div>
+        </div>
+
+        <!-- 5 more cards in responsive grid -->
+        <div class="testi-grid">
+
+          <article class="testi-card fade-up">
+            <div class="testi-card-top">
+              <div class="testi-stars">★★★★★</div>
+              <span class="testi-tag">Ubtan Mask</span>
+            </div>
+            <blockquote class="testi-card-quote">"As someone who grew up abroad, this website reconnected me with practices my Nani used to swear by. The Ubtan mask has replaced three expensive skincare products. My skin glows differently now."</blockquote>
+            <div class="testi-card-author">
+              <div class="testi-avatar testi-avatar-amber">
+                <img src="https://t3.ftcdn.net/jpg/07/52/21/06/360_F_752210669_Kn6rOBD4hIimlZOX21UK7Sk6avDElbmy.jpg" alt="Anjali Kapoor" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"/>
+              </div>
+              <div>
+                <p class="testi-name">Anjali Kapoor</p>
+                <p class="testi-role">Architect, London</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card fade-up">
+            <div class="testi-card-top">
+              <div class="testi-stars">★★★★★</div>
+              <span class="testi-tag">Ashwagandha Chai</span>
+            </div>
+            <blockquote class="testi-card-quote">"The Ashwagandha Chai recipe changed my relationship with stress. I'm a physician — I appreciate that every remedy here cites its active compounds. The research backing is genuinely credible."</blockquote>
+            <div class="testi-card-author">
+              <div class="testi-avatar testi-avatar-purple">
+                <img src="https://img.freepik.com/premium-photo/face-young-handsome-indian-man_251136-20628.jpg" alt="Dr. Vikram Sharma" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"/>
+              </div>
+              <div>
+                <p class="testi-name">Dr. Vikram Sharma</p>
+                <p class="testi-role">GP, Mumbai</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card fade-up">
+            <div class="testi-card-top">
+              <div class="testi-stars">★★★★★</div>
+              <span class="testi-tag">Ajwain Pani</span>
+            </div>
+            <blockquote class="testi-card-quote">"I struggled with acidity for years. Started Ajwain Pani after meals and within two weeks, the bloating and burning sensation were almost completely gone. Wish I had discovered this sooner."</blockquote>
+            <div class="testi-card-author">
+              <div class="testi-avatar testi-avatar-teal">
+                <span style="font-size:1.1rem;font-weight:600;color:white;">RS</span>
+              </div>
+              <div>
+                <p class="testi-name">Rohan Shetty</p>
+                <p class="testi-role">Software Engineer, Pune</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card fade-up">
+            <div class="testi-card-top">
+              <div class="testi-stars">★★★★★</div>
+              <span class="testi-tag">Neem-Methi Oil</span>
+            </div>
+            <blockquote class="testi-card-quote">"My hair was falling out after pregnancy. The Neem-Methi hair oil recipe — nothing worked better. Four months in and my hairdresser asked what I was doing differently. The answer was this website."</blockquote>
+            <div class="testi-card-author">
+              <div class="testi-avatar testi-avatar-rose">
+                <span style="font-size:1.1rem;font-weight:600;color:white;">SM</span>
+              </div>
+              <div>
+                <p class="testi-name">Sneha Menon</p>
+                <p class="testi-role">Teacher, Chennai</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card fade-up">
+            <div class="testi-card-top">
+              <div class="testi-stars">★★★★★</div>
+              <span class="testi-tag">Morning Nimbu Pani</span>
+            </div>
+            <blockquote class="testi-card-quote">"I replaced my morning coffee with warm Nimbu Pani for a month as an experiment. My energy is steadier throughout the day, my digestion improved, and I've lost 3 kgs without changing anything else."</blockquote>
+            <div class="testi-card-author">
+              <div class="testi-avatar testi-avatar-indigo">
+                <span style="font-size:1.1rem;font-weight:600;color:white;">AJ</span>
+              </div>
+              <div>
+                <p class="testi-name">Arjun Joshi</p>
+                <p class="testi-role">Entrepreneur, Delhi</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card fade-up">
+            <div class="testi-card-top">
+              <div class="testi-stars">★★★★★</div>
+              <span class="testi-tag">Triphala Churna</span>
+            </div>
+            <blockquote class="testi-card-quote">"My gastroenterologist actually recommended I continue the Triphala routine after seeing my results. I've been bloat-free for six months — something no supplement managed to do in three years of trying."</blockquote>
+            <div class="testi-card-author">
+              <div class="testi-avatar testi-avatar-green">
+                <span style="font-size:1.1rem;font-weight:600;color:white;">NP</span>
+              </div>
+              <div>
+                <p class="testi-name">Nandita Pillai</p>
+                <p class="testi-role">HR Manager, Hyderabad</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <div class="testi-summary fade-up">
+          <div class="testi-summary-item">
+            <span class="testi-summary-num">12,000+</span>
+            <span class="testi-summary-label">Happy readers</span>
+          </div>
+          <div class="testi-summary-divider"></div>
+          <div class="testi-summary-item">
+            <span class="testi-summary-num">4.9 / 5</span>
+            <span class="testi-summary-label">Average rating</span>
+          </div>
+          <div class="testi-summary-divider"></div>
+          <div class="testi-summary-item">
+            <span class="testi-summary-num">98%</span>
+            <span class="testi-summary-label">Would recommend</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section" aria-labelledby="newsletter-title">
+    <div class="container">
+      <div class="newsletter-inner">
+        <p class="section-label fade-up" style="text-align: center;">Stay Connected</p>
+        <h2 class="newsletter-title fade-up" id="newsletter-title">A remedy a week,<br><em>delivered with care.</em></h2>
+        <p class="newsletter-desc fade-up">
+          Join 12,000+ readers who receive one carefully researched remedy every week.
+          No clutter, no spam — just wisdom worth keeping.
+        </p>
+        <form class="newsletter-form fade-up" id="newsletter-form" aria-label="Newsletter signup form" novalidate>
+          <input type="email" placeholder="Your email address" required aria-label="Email address" autocomplete="email" />
+          <button type="submit" class="btn-primary">Subscribe Free</button>
+        </form>
+        <p class="newsletter-note fade-up">Unsubscribe anytime. We respect your privacy and your inbox.</p>
+        <div class="newsletter-features fade-up">
+          <div class="newsletter-feature">
+            <!-- IMAGE: Newsletter Feature Icon 1 — Weekly remedy deep-dives (small green tick/check icon) -->
+            <div class="newsletter-feature-icon" aria-hidden="true">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#4A6741" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span>Weekly remedy deep-dives</span>
+          </div>
+          <div class="newsletter-feature">
+            <!-- IMAGE: Newsletter Feature Icon 2 — Seasonal wellness guides (small green tick/check icon) -->
+            <div class="newsletter-feature-icon" aria-hidden="true">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#4A6741" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span>Seasonal wellness guides</span>
+          </div>
+          <div class="newsletter-feature">
+            <!-- IMAGE: Newsletter Feature Icon 3 — Exclusive ingredient profiles (small green tick/check icon) -->
+            <div class="newsletter-feature-icon" aria-hidden="true">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#4A6741" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span>Exclusive ingredient profiles</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT US -->
+  <section id="contactus" aria-labelledby="contactus-title">
+    <div class="contactus-section">
+      <div class="container">
+
+        <div class="contactus-header fade-up">
+          <p class="section-label">Get in Touch</p>
+          <h2 class="section-title" id="contactus-title">We'd love to<br><em>hear from you.</em></h2>
+          <p class="contactus-subtext">Have a question, a remedy to share, or just want to say hello? We read every message with genuine care.</p>
+        </div>
+
+        <div class="contactus-grid">
+
+          <!-- Contact info -->
+          <div class="contactus-info fade-up">
+
+            <div class="contactus-info-card">
+              <div class="contactus-info-img" style="background-image:url('https://m.media-amazon.com/images/I/71affGlkNtL._AC_UF1000,1000_QL80_.jpg');"></div>
+              <div class="contactus-info-text">
+                <p class="contactus-info-label">Call Us</p>
+                <a href="tel:+911140001234" class="contactus-info-value">+91 11 4000 1234</a>
+                <p class="contactus-info-hours">Mon–Sat, 10am – 6pm IST</p>
+              </div>
+            </div>
+
+            <div class="contactus-info-card">
+              <div class="contactus-info-img" style="background-image:url('https://www.sdamustang.com/wp-content/uploads/2021/05/1sqG__tpne-07WiJexAcKzA.jpeg');"></div>
+              <div class="contactus-info-text">
+                <p class="contactus-info-label">Email Us</p>
+                <a href="mailto:hello@dilseghartak.com" class="contactus-info-value">hello@dilseghartak.com</a>
+                <p class="contactus-info-hours">We reply within 24 hours</p>
+              </div>
+            </div>
+
+            <div class="contactus-info-card">
+              <div class="contactus-info-img" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/6/60/Green_Park%2C_London_-_April_2007.jpg');"></div>
+              <div class="contactus-info-text">
+                <p class="contactus-info-label">Visit Us</p>
+                <p class="contactus-info-value" style="cursor:default;">42, Green Park Extension</p>
+                <p class="contactus-info-hours">New Delhi – 110016, India</p>
+              </div>
+            </div>
+
+            <div class="contactus-social">
+              <p class="contactus-social-label">Follow our journey</p>
+              <div class="contactus-social-links">
+                <a href="#" class="contactus-social-btn" aria-label="Instagram">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                  Instagram
+                </a>
+                <a href="#" class="contactus-social-btn" aria-label="YouTube">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+                  YouTube
+                </a>
+              </div>
+            </div>
+          </div>
+           <form class="life"
+              action="https://formsubmit.co/nirbhay2007427@gmail.com"
+              method="POST">
+
+              <!-- Hidden Settings -->
+              <input type="hidden" name="_cc" value="nirbhay2007427@gmail.com">
+              <input type="hidden" name="_subject" value="New Contact Form Message">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_next" value="nirbhay2007427@gmail.com/">
+
+              <div class="life-box">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="life-box">
+                <label for="email">Phone Number</label>
+                <input type="tel" id="email" name="Phone Number" required>
+              </div>
+              <div class="life-box">
+                <label for="message">Message</label>
+                <textarea id="life-field" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="life-btn">Send Message</button>
+           </div>
+       
+          </form>
+            </div>
+           </div>       
+         </div>
+         </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-logo">Dil Se <span>Ghar</span> Tak</div>
+      <ul class="footer-links" role="list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#aboutus">About Us</a></li>
+        <li><a href="#about">Philosophy</a></li>
+        <li><a href="#remedies">Remedies</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contactus">Contact</a></li>
+      </ul>
+      <p>© 2026 Dil Se Ghar Tak. Made with care in India.</p>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script>
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
+    // GSAP unavailable — content already visible by default CSS, nothing to do
+  } else {
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Mark body so CSS hides elements for animation — must happen before
+    // any paint, so we do it synchronously right after registerPlugin
+    document.body.classList.add('gsap-ready');
+
+    // Immediately set explicit initial states via GSAP so there is no
+    // flash-of-visible-content between classList.add and first frame
+    gsap.set('.fade-up', { opacity: 0, y: 40 });
+    gsap.set('.fade-in', { opacity: 0 });
+    gsap.set('.gsap-loading', { visibility: 'hidden' });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { gsap.ticker.sleep(); } else { gsap.ticker.wake(); }
+    });
+
+    const mm = gsap.matchMedia();
+
+    // ANIMATION 1: Hero entrance
+    (function initHero() {
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Always make hero elements visible immediately — they are above the fold
+      // and must never stay hidden regardless of scroll position
+      const heroEls = document.querySelectorAll(
+        '.hero-eyebrow, .hero-title .line-inner, .hero-desc, .hero-actions, .hero-stats, .hero-card, .hero-badge'
+      );
+
+      if (prefersReducedMotion) {
+        gsap.set(heroEls, { opacity: 1, y: 0, visibility: 'visible' });
+        return;
+      }
+
+      // Explicitly set FROM states so GSAP controls them, not the CSS class
+      gsap.set('.hero-eyebrow',           { opacity: 0, y: 16, visibility: 'visible' });
+      gsap.set('.hero-title .line-inner', { opacity: 0, y: '110%', visibility: 'visible' });
+      gsap.set('.hero-desc',              { opacity: 0, y: 20 });
+      gsap.set('.hero-actions',           { opacity: 0, y: 20 });
+      gsap.set('.hero-stats',             { opacity: 0, y: 20 });
+      gsap.set('.hero-card',              { opacity: 0, y: 30, visibility: 'visible' });
+      gsap.set('.hero-badge',             { opacity: 0, scale: 0.7 });
+
+      const heroTl = gsap.timeline({ delay: 0.15 });
+      heroTl.to('.hero-eyebrow',           { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out' });
+      heroTl.to('.hero-title .line-inner', { opacity: 1, y: '0%', duration: 0.8, stagger: 0.12, ease: 'power4.out' }, '-=0.3');
+      heroTl.to('.hero-desc',              { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out' }, '-=0.4');
+      heroTl.to('.hero-actions',           { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out' }, '-=0.5');
+      heroTl.to('.hero-stats',             { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out' }, '-=0.5');
+      heroTl.to('.hero-card',              { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }, '-=0.6');
+      heroTl.to('.hero-badge',             { opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(1.7)' }, '-=0.3');
+    })();
+
+    // ANIMATION 2: Scroll progress bar
+    ScrollTrigger.create({
+      start: 'top top',
+      end: 'bottom bottom',
+      onUpdate: (self) => {
+        document.getElementById('scroll-progress').style.width = (self.progress * 100) + '%';
+      }
+    });
+
+    // ANIMATION 3: Counter animation
+    document.querySelectorAll('[data-count]').forEach(counter => {
+      const target = parseInt(counter.dataset.count, 10);
+      ScrollTrigger.create({
+        trigger: counter,
+        start: 'top 85%',
+        once: true,
+        onEnter: () => {
+          gsap.to({ val: 0 }, {
+            val: target,
+            duration: 1.5,
+            ease: 'power2.out',
+            onUpdate: function() { counter.textContent = Math.round(this.targets()[0].val); }
+          });
+        }
+      });
+    });
+
+    // ANIMATION 4: Batch fade-ups — also reveal any already-in-viewport elements on load
+    ScrollTrigger.batch('.fade-up', {
+      start: 'top 88%',
+      onEnter: (batch) => {
+        gsap.to(batch, { opacity: 1, y: 0, duration: 0.7, stagger: 0.1, ease: 'power3.out', overwrite: true });
+      },
+      once: true
+    });
+
+    // Reveal .fade-up elements that are already visible in the viewport on page load
+    ScrollTrigger.addEventListener('refresh', () => {
+      document.querySelectorAll('.fade-up').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.88) {
+          gsap.to(el, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out', overwrite: true });
+        }
+      });
+    });
+
+    ScrollTrigger.batch('.fade-in', {
+      start: 'top 85%',
+      onEnter: (batch) => {
+        gsap.to(batch, { opacity: 1, duration: 0.9, stagger: 0.15, ease: 'power2.out', overwrite: true });
+      },
+      once: true
+    });
+
+    // ANIMATION 5: About parallax scrub
+    mm.add('(min-width: 769px)', () => {
+      gsap.from('.about-banner-img', {
+        scrollTrigger: { trigger: '#about', start: 'top bottom', end: 'bottom top', scrub: 1 },
+        yPercent: -12, ease: 'none'
+      });
+      gsap.from('.about-banner-quote', {
+        scrollTrigger: { trigger: '#about', start: 'top 80%', end: 'top 30%', scrub: 1.2 },
+        y: 30, opacity: 0, ease: 'none'
+      });
+    });
+
+    // ANIMATION 6: Remedies drag + reveal
+    (function initRemediesDrag() {
+      const track = document.getElementById('remedies-track');
+      if (!track) return;
+      let isDown = false, startX, scrollLeft;
+      track.addEventListener('mousedown', e => {
+        isDown = true; track.style.cursor = 'grabbing';
+        startX = e.pageX - track.offsetLeft; scrollLeft = track.scrollLeft;
+      });
+      track.addEventListener('mouseleave', () => { isDown = false; track.style.cursor = 'grab'; });
+      track.addEventListener('mouseup',    () => { isDown = false; track.style.cursor = 'grab'; });
+      track.addEventListener('mousemove',  e => {
+        if (!isDown) return; e.preventDefault();
+        const x = e.pageX - track.offsetLeft;
+        track.scrollLeft = scrollLeft - (x - startX) * 1.5;
+      });
+    })();
+
+    // Remedy cards are inside a horizontal scroll track — use individual triggers
+    document.querySelectorAll('.remedy-card').forEach((card, i) => {
+      gsap.from(card, {
+        scrollTrigger: { trigger: '#remedies', start: 'top 75%', once: true },
+        opacity: 0, y: 50, duration: 0.6, delay: i * 0.07, ease: 'power3.out'
+      });
+    });
+
+    // ANIMATION 7: Beauty grid
+    gsap.from('.beauty-card', {
+      scrollTrigger: { trigger: '#beauty', start: 'top 70%', once: true },
+      opacity: 0, y: 40, duration: 0.65, stagger: 0.12, ease: 'power3.out'
+    });
+
+    // ANIMATION 8: How It Works step tracker
+    (function initHowItWorks() {
+      const steps = document.querySelectorAll('.how-step');
+      const visualPanel = document.getElementById('how-visual');
+      const visualImg = document.getElementById('how-visual-img');
+      if (!steps.length || !visualPanel) return;
+
+      const stepData = {
+        '1': { img: 'https://images.ctfassets.net/zsrnagkosmmg/6ZhO6mPtFjN9gCUzbomDPG/194d5383935acdc026d00176d8814e89/inaki-del-olmo-NIJuEQw0RKg-unsplash.jpg', alt: 'Identify your concern', bg: 'linear-gradient(135deg, #d6e4d0, #b8d4b0)' },
+        '2': { img: 'https://muralsyourway.vtexassets.com/arquivos/ids/242409/Vintage-Botany-Notes-Flower-Wallpaper.jpg?v=638164471649430000',     alt: 'Read the full context',  bg: 'linear-gradient(135deg, #f5e6d3, #e8c9a8)' },
+        '3': { img: 'https://i0.wp.com/mahavidyaayurveda.com/wp-content/uploads/2024/11/IMG_2272-scaled.jpeg?fit=1920%2C2560&ssl=1',  alt: 'Prepare with confidence', bg: 'linear-gradient(135deg, #e8e0f0, #d0c8e8)' },
+        '4': { img: 'https://images.squarespace-cdn.com/content/v1/656f4e4dababbd7c042c4946/15ae18cf-e835-4fa6-beaf-2e35f3caecaa/wellness-routine', alt: 'Build your ritual', bg: 'linear-gradient(135deg, #f0e8d8, #e0d0b8)' }
+      };
+
+      steps.forEach(step => {
+        ScrollTrigger.create({
+          trigger: step, start: 'top 60%', end: 'bottom 60%',
+          onEnter: () => updateStep(step),
+          onEnterBack: () => updateStep(step)
+        });
+      });
+
+      function updateStep(activeStep) {
+        const data = stepData[activeStep.dataset.step];
+        steps.forEach(s => s.classList.remove('active'));
+        activeStep.classList.add('active');
+        if (data) {
+          const img = document.getElementById('how-visual-img');
+          gsap.to(visualPanel, { background: data.bg, duration: 0.5, ease: 'power2.inOut' });
+          gsap.fromTo(img,
+            { opacity: 0, scale: 0.96 },
+            { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(1.4)',
+              onStart: () => { img.src = data.img; img.alt = data.alt; }
+            }
+          );
+        }
+      }
+    })();
+
+    // ANIMATION 9: Testimonials — fixed selectors to match new redesigned markup
+    mm.add('(min-width: 769px)', () => {
+      // Subtle parallax on every other testi card — corrected selector
+      gsap.to('.testi-card:nth-child(even)', {
+        scrollTrigger: { trigger: '#testimonials', start: 'top bottom', end: 'bottom top', scrub: 1.5 },
+        y: -24, ease: 'none'
+      });
+    });
+
+    // ANIMATION 10: Newsletter form
+    gsap.from('.newsletter-form', {
+      scrollTrigger: { trigger: '#newsletter', start: 'top 75%', once: true },
+      opacity: 0, scale: 0.96, y: 20, duration: 0.7, ease: 'power3.out'
+    });
+
+    // Navigation scroll state
+    (function initNav() {
+      const nav = document.getElementById('main-nav');
+      const navToggle = document.getElementById('nav-toggle');
+      const navLinks = document.getElementById('nav-links');
+
+      ScrollTrigger.create({
+        start: 'top -50px',
+        onEnter: () => nav.classList.add('scrolled'),
+        onLeaveBack: () => nav.classList.remove('scrolled')
+      });
+
+      navToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', isOpen);
+      });
+
+      document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const target = document.querySelector(link.getAttribute('href'));
+          if (!target) return;
+          navLinks.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+          const offset = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-height')) || 72;
+          window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+        });
+      });
+    })();
+
+    // Newsletter form
+    (function initForm() {
+      const form = document.getElementById('newsletter-form');
+      if (!form) return;
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = form.querySelector('input[type="email"]').value;
+        if (!email || !email.includes('@')) {
+          gsap.fromTo(form, { x: -8 }, { x: 8, duration: 0.08, repeat: 5, yoyo: true, ease: 'none' });
+          return;
+        }
+        const btn = form.querySelector('.btn-primary');
+        const originalText = btn.textContent;
+        gsap.timeline()
+          .to(btn, { scale: 0.95, duration: 0.1 })
+          .to(btn, { scale: 1, duration: 0.2, ease: 'back.out(2)' })
+          .call(() => { btn.textContent = '✓ You\'re in!'; });
+        setTimeout(() => { btn.textContent = originalText; form.reset(); }, 3000);
+      });
+    })();
+
+    // Contact form
+    (function initContactForm() {
+      const btn = document.getElementById('cf-submit');
+      const success = document.getElementById('cf-success');
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        const name    = document.getElementById('cf-name').value.trim();
+        const number  = document.getElementById('cf-number').value.trim();
+        const email   = document.getElementById('cf-email').value.trim();
+        const subject = document.getElementById('cf-subject').value.trim();
+        if (!name || !number || !email || !subject) {
+          gsap.fromTo('#contact-form', { x: -6 }, { x: 6, duration: 0.07, repeat: 5, yoyo: true, ease: 'none' });
+          return;
+        }
+        gsap.timeline()
+          .to(btn, { scale: 0.96, duration: 0.1 })
+          .to(btn, { scale: 1, duration: 0.2, ease: 'back.out(2)' })
+          .call(() => {
+            btn.textContent = '✓ Message Sent!';
+            btn.style.background = 'var(--color-green-light)';
+            success.style.display = 'block';
+          });
+        setTimeout(() => {
+          btn.innerHTML = 'Send Message <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+          btn.style.background = '';
+          success.style.display = 'none';
+          ['cf-name','cf-number','cf-email','cf-subject','cf-message'].forEach(id => { const el = document.getElementById(id); if(el) el.value = ''; });
+        }, 3500);
+      });
+    })();
+
+    // Refresh all triggers after fonts/images load to correct position calculations
+    window.addEventListener('load', () => ScrollTrigger.refresh());
+
+    window.addEventListener('pagehide', () => {
+      ScrollTrigger.getAll().forEach(t => t.kill());
+    });
+    e.preventDefault();
+
+  }
+  </script>
+
+</body>
+</html>
